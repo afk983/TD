@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Tặng Duyên</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="locked">
+    <div class="photo-frame">
+      <!-- Canvas giữ nguyên tỷ lệ ảnh -->
+      <canvas id="avatar-canvas" width="600" height="820"></canvas>
+      <canvas id="sparkle-canvas" width="600" height="820"></canvas>
+    </div>
+
+    <div class="password-screen" id="password-screen">
+      <form class="password-box" id="password-form">
+        <h1>Năm sinh của bạn:</h1>
+        <p></p>
+        <input
+          type="text"
+          id="password-input"
+          placeholder="Năm sinh"
+          autocomplete="current-password"
+          required
+        />
+        <button type="submit">Xem nội dung</button>
+        <p id="password-error"></p>
+      </form>
+    </div>
+
+    <audio id="background-music" src="music.mp3" loop preload="auto"></audio>
+
+    <script src="main.js" defer></script>
+  </body>
+</html>
